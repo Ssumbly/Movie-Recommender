@@ -1,8 +1,6 @@
-# 🎬 Movie Recommendation System
+
 
 A web-based movie recommendation system that suggests new movies based on user ratings using collaborative filtering and content-based approaches.
-
-## 🏗️ Project Structure
 
 ```
 Movie_Rec/
@@ -16,19 +14,13 @@ Movie_Rec/
 └── README.md             # This file
 ```
 
-## 🚀 Features
 
-- **Movie Rating System**: Rate movies you've seen (1-5 stars)
-- **Personalized Recommendations**: AI-powered movie suggestions
-- **Movie Database**: Browse and search through available movies
-- **User Management**: Track ratings and preferences per user
-- **Modern Web Interface**: Clean, responsive Streamlit UI
 
-## 🛠️ Setup Instructions
+# Setup Instructions
 
-### Prerequisites
-- Python 3.8 or higher
-- pip (Python package manager)
+
+1. In the secrets.template.toml file retrieve an API key from
+ https://www.themoviedb.org/settings/api
 
 ### Backend Setup
 1. Navigate to the backend directory:
@@ -36,7 +28,7 @@ Movie_Rec/
    cd backend
    ```
 
-2. Create a virtual environment (recommended):
+2. Create a virtual environment :
    ```bash
    python -m venv venv
    # On Windows:
@@ -86,7 +78,7 @@ Movie_Rec/
    
    The web app will open at: http://localhost:8501
 
-## 📊 Data Setup
+##  Data Setup
 
 ### MovieLens Dataset
 The system is designed to work with the MovieLens dataset. To use real data:
@@ -125,7 +117,7 @@ The system is designed to work with the MovieLens dataset. To use real data:
 - `POST /recommendations` - Get personalized recommendations
 - `GET /health` - Health check
 
-## 🎯 Usage
+##  Usage
 
 1. **Start the Backend**: Run the FastAPI server first
 2. **Start the Frontend**: Run the Streamlit app
@@ -133,38 +125,6 @@ The system is designed to work with the MovieLens dataset. To use real data:
 4. **Get Recommendations**: Use the "Get Recommendations" page to receive suggestions
 5. **Browse Movies**: Explore the movie database
 
-## 🔮 Future Enhancements
 
-- [ ] Database integration (PostgreSQL/MySQL)
-- [ ] Advanced ML algorithms (neural networks, matrix factorization)
-- [ ] User authentication and profiles
-- [ ] Movie posters and additional metadata
-- [ ] Social features (friend recommendations, reviews)
-- [ ] Mobile-responsive design
-- [ ] Real-time recommendations
 
-## 🐛 Troubleshooting
 
-### Common Issues
-
-1. **Port Already in Use**: If port 8000 or 8501 is busy, change the port in the respective files
-2. **Dependencies Issues**: Make sure you're using the correct Python version and virtual environment
-3. **API Connection Error**: Ensure the backend is running before starting the frontend
-
-### Getting Help
-
-- Check the API documentation at http://localhost:8000/docs
-- Review the console output for error messages
-- Ensure all dependencies are properly installed
-
-## 📝 License
-
-This project is open source and available under the MIT License.
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
----
-
-**Happy movie watching! 🍿**
