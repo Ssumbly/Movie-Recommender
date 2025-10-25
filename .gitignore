@@ -1,0 +1,25 @@
+# Data files (too large for GitHub)
+data/ml-latest/
+*.csv
+*.json
+
+# Streamlit secrets (keep API keys private)
+.streamlit/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+*.env
